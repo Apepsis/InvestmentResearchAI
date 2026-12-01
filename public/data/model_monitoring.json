@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:33:04+00:00",
+  "generatedAt": "2026-12-01T10:59:40+00:00",
   "mode": "live",
   "status": "healthy",
   "data": {
@@ -10,65 +10,65 @@
     "providerErrors": 0
   },
   "featureDrift": {
-    "maximumAbsoluteShift": 1.4627,
+    "maximumAbsoluteShift": 1.26933,
     "thresholdWarning": 2.0,
     "thresholdCritical": 3.0,
     "topShifts": [
       {
-        "feature": "volume_z_20",
-        "referenceMean": 0.00249636,
-        "latestMean": -1.54088217,
-        "standardizedShift": -1.4627
-      },
-      {
-        "feature": "spy_ret_20",
-        "referenceMean": 0.01220616,
-        "latestMean": -0.05334301,
-        "standardizedShift": -1.42158
+        "feature": "ret_5",
+        "referenceMean": 0.00462327,
+        "latestMean": 0.06413612,
+        "standardizedShift": 1.26933
       },
       {
         "feature": "spy_ret_60",
-        "referenceMean": 0.03566987,
-        "latestMean": -0.04578313,
-        "standardizedShift": -1.14275
+        "referenceMean": 0.03561789,
+        "latestMean": -0.0497045,
+        "standardizedShift": -1.19674
       },
       {
         "feature": "vol_20",
-        "referenceMean": 0.29265546,
-        "latestMean": 0.48932058,
-        "standardizedShift": 1.11226
+        "referenceMean": 0.29280618,
+        "latestMean": 0.47732199,
+        "standardizedShift": 1.04331
+      },
+      {
+        "feature": "spy_ret_20",
+        "referenceMean": 0.01219416,
+        "latestMean": -0.03016989,
+        "standardizedShift": -0.91835
+      },
+      {
+        "feature": "volume_z_20",
+        "referenceMean": 0.004643,
+        "latestMean": 0.93394614,
+        "standardizedShift": 0.88091
       },
       {
         "feature": "spy_sma_200_ratio",
-        "referenceMean": 0.05458031,
-        "latestMean": -0.00363995,
-        "standardizedShift": -0.82824
-      },
-      {
-        "feature": "ret_20",
-        "referenceMean": 0.01822402,
-        "latestMean": -0.04513731,
-        "standardizedShift": -0.67263
+        "referenceMean": 0.05459963,
+        "latestMean": 0.00226265,
+        "standardizedShift": -0.74405
       },
       {
         "feature": "drawdown_252",
-        "referenceMean": -0.11944114,
-        "latestMean": -0.20527621,
-        "standardizedShift": -0.66973
+        "referenceMean": -0.11956849,
+        "latestMean": -0.20419563,
+        "standardizedShift": -0.66015
       },
       {
         "feature": "ret_60",
-        "referenceMean": 0.05402243,
-        "latestMean": -0.04563442,
-        "standardizedShift": -0.59519
+        "referenceMean": 0.05394064,
+        "latestMean": -0.05436318,
+        "standardizedShift": -0.64674
       }
     ]
   },
   "performance": {
-    "evaluatedPredictions": 3686,
+    "evaluatedPredictions": 3782,
     "recentWindow": 120,
     "accuracy": 0.583333,
-    "brierScore": 0.247742,
+    "brierScore": 0.248133,
     "minimumWindowForAlert": 30
   },
   "governance": {
