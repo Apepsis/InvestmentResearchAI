@@ -1,37 +1,22 @@
 {
-  "generatedAt": "2026-12-04T21:21:38+00:00",
-  "mode": "intraday",
+  "generatedAt": "2026-12-05T03:42:32+00:00",
+  "mode": "live",
   "deliveryEnabled": true,
-  "deliveryStatus": "sent",
+  "deliveryStatus": "no-new-alerts",
   "deliveryErrorClass": null,
-  "newAlertsSent": 2,
+  "newAlertsSent": 0,
   "candidates": [
     {
-      "fingerprint": "0928580ad1214459972e",
-      "code": "intraday_price_drop",
-      "severity": "critical",
-      "ticker": "ORCL",
-      "title": "Caída extraordinaria para revisar: ORCL",
-      "message": "ORCL registra -9.40% desde la referencia diaria (107.69 → 97.57 USD). Esto no es una orden de venta; comprobar noticia, liquidez y tesis.",
-      "cooldownHours": 4,
-      "observedPrice": 97.57,
-      "referencePrice": 107.69,
-      "change": -0.09397344
-    },
-    {
-      "fingerprint": "643ec636b88bff289553",
-      "code": "intraday_price_drop",
-      "severity": "critical",
-      "ticker": "NVDA",
-      "title": "Caída extraordinaria para revisar: NVDA",
-      "message": "NVDA registra -8.12% desde la referencia diaria (150.57 → 138.35 USD). Esto no es una orden de venta; comprobar noticia, liquidez y tesis.",
-      "cooldownHours": 4,
-      "observedPrice": 138.35,
-      "referencePrice": 150.57,
-      "change": -0.08115827
+      "fingerprint": "318cfaa8f8e3c034ae66",
+      "code": "neural_model_promoted",
+      "severity": "info",
+      "ticker": null,
+      "title": "Nuevo Neural Champion promovido",
+      "message": "neural-v8-20260910-regularized-79811919f5 aprobó los gates temporales, de calibración y múltiples ensayos.",
+      "cooldownHours": 720
     }
   ],
-  "pendingAfterCooldown": 2,
+  "pendingAfterCooldown": 0,
   "history": [
     {
       "fingerprint": "318cfaa8f8e3c034ae66",
@@ -590,6 +575,5 @@
       "mode": "intraday"
     }
   ],
-  "quoteSource": "iex",
-  "policy": "Monitor de 5 minutos; no reentrena ni ejecuta operaciones. Las señales exigen verificación humana."
+  "policy": "Solo se envía un digest deduplicado; oportunidades requieren acuerdo entre 20 y 60 sesiones. No ejecuta operaciones."
 }

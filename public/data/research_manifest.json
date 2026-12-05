@@ -1,67 +1,67 @@
 {
-  "generatedAt": "2026-12-04T11:07:08+00:00",
+  "generatedAt": "2026-12-05T03:42:33+00:00",
   "mode": "live",
-  "runId": "20261204T110708Z-8bb5ab34",
+  "runId": "20261205T034233Z-40fb6606",
   "modelVersion": "persistent-neural-research-v8",
-  "gitCommit": "f7fbbe52d56d",
-  "dataHash": "sha256:8bb5ab34180adf2feacc1d2caab38dcc76f82c62e4a3e44777bfeb5faef28266",
+  "gitCommit": "ba58f910a6e5",
+  "dataHash": "sha256:40fb6606ce9515e5bec78011b08ca84eb1660083344cc7eb118c11932de6b415",
   "horizon": "5, 20 y 60 sesiones",
   "assetsProcessed": 33,
   "assetsExpected": 33,
-  "newsClassified": 229,
+  "newsClassified": 264,
   "nonCriticalErrors": 0,
   "testsPassed": 27,
   "dataCoverage": 100.0,
-  "durationSeconds": 109.88,
-  "predictionsPublished": 6579,
-  "predictionsEvaluated": 4070,
+  "durationSeconds": 121.87,
+  "predictionsPublished": 6675,
+  "predictionsEvaluated": 4166,
   "alertsDetected": 1,
   "alertDeliveryStatus": "no-new-alerts",
   "artifacts": [
     {
       "name": "market.json",
-      "sha256": "ae09b05a799e8ab06017c8e1e994b3aaacf31ef07cb6998939a1d725504c7e44",
-      "bytes": 410043
+      "sha256": "eb3cde5c78df431941d1fc299fc4644e06172a031c7c544b2a2740b3021a22d1",
+      "bytes": 438024
     },
     {
       "name": "backtest.json",
-      "sha256": "0596ce9303943a97c21bc226d9cb3657379d0484982bf1ea7ef65cbb07ddb863",
-      "bytes": 33240
+      "sha256": "cb1ca2043fbd58503ee767692927707c1af84c95e7c6358d7f530bb4c8c55e57",
+      "bytes": 33242
     },
     {
       "name": "risk_model.json",
-      "sha256": "087a2e0c5c71d5d2bdda8a86b1dfb6f3793357745a998b4b40229fefae67e98b",
-      "bytes": 467192
+      "sha256": "55af067f8a50ed3c4c1bf9134ce06d96b06633e27ed16fb9e77270a5ce4e164c",
+      "bytes": 467169
     },
     {
       "name": "event_studies.json",
-      "sha256": "1bc175fc5c24d0ecb5e01eeb3444feacdd90bedcb6861a84b7ed86133933f79f",
-      "bytes": 112479
+      "sha256": "b217e283aff7752d32953df62ac3cbe803bd5093203adf18e6936a96d2db25bc",
+      "bytes": 129083
     },
     {
       "name": "live_predictions.json",
-      "sha256": "af1bc798dcb3fffd9da7da63814a736d21dcf2fa719e6b33763ac09b4e4245ee",
-      "bytes": 345906
+      "sha256": "30464aa69cbf2caf9254aa4333eceba3b9a64e9484b9e7a859a547bf27830abf",
+      "bytes": 346098
     },
     {
       "name": "prediction_ledger.json",
-      "sha256": "d85af932f074f2be1b5fcc301d8b40650cf969df8ab22ae32603b1c826226e99",
-      "bytes": 24430277
+      "sha256": "8aef037900c10497e954f650ca52b3ca306e3235c6e77b18d0677ffb1529ddcc",
+      "bytes": 24795122
     },
     {
       "name": "model_registry.json",
-      "sha256": "15dd398c6fddf385d3b1d7a629a1860ea57864d92fae593f005803d8a84d9db1",
-      "bytes": 19659
+      "sha256": "4b2927022ac9561da3ffa3938128f13c30deda4f54f0adae646f3fb1455ab38d",
+      "bytes": 19648
     },
     {
       "name": "model_monitoring.json",
-      "sha256": "8f89e16a0123370364a5ef71905f49c784fc068775deea9864fd0a9ed3962a54",
-      "bytes": 2079
+      "sha256": "a715f611726808ea393fbe3cdf87724529d9a99a8b7589c0b12d2a6ecb797b2d",
+      "bytes": 2087
     },
     {
       "name": "alerts.json",
-      "sha256": "18d5f95784a6800602ff0355e371cc621ef58e4e9853ebcb157067c1d575c524",
-      "bytes": 15482
+      "sha256": "ccc183eeac37719664fea33b9d9378e328ce45bf21e40bfb94c38e33a08af963",
+      "bytes": 15920
     },
     {
       "name": "build_journal.json",
@@ -70,33 +70,33 @@
     },
     {
       "name": "fast_signals.json",
-      "sha256": "b49d6358b0cdb1f4e1b5f2ef7b73a228a478462b17a90e971c425ae4fdacb559",
-      "bytes": 239099
+      "sha256": "8780ede10a68029c2511739c6434bd13264b0760f31d53c7234ca82d732cd830",
+      "bytes": 238384
     },
     {
       "name": "neural_lab.json",
-      "sha256": "b897b2490ad65a37c74b3f7f238657d18c00db753a57f419aa1e387e34b3c71a",
-      "bytes": 280827
+      "sha256": "f52ee7a79099b7437f710eedea02b0f1176f65d7f0b0d3689f1a41cfe2b8e241",
+      "bytes": 279957
     },
     {
       "name": "neural_prediction_ledger.json",
-      "sha256": "5a8de78178957b2fec7ae8b2e358fc3b253e9d963a42cc28f6322dac93783f9c",
-      "bytes": 29495381
+      "sha256": "6e6074f684272ffc5ff9bc21f856f493e5cd5645d5b7bb16d346a8ddb71ae96b",
+      "bytes": 29793569
     },
     {
       "name": "models/champion.json",
-      "sha256": "331d8b1fd0ced80231713d7090267b66be921e4901a65b775a44dae524a2a3bb",
-      "bytes": 98062
+      "sha256": "45c0e06fdac53d0979df3918b95fa0fd123ada5e6bb286ad31808f3de316a6b2",
+      "bytes": 96823
     },
     {
       "name": "models/neural_registry.json",
-      "sha256": "2d796e44292454bedd13af8aee1bdd3e9648e5a0a689ea34ab88b9c4abddffed",
+      "sha256": "9d33944c1e41b870952c195a95121ca687ad57afb1a23f5226f523561bd83b7d",
       "bytes": 1047
     },
     {
       "name": "models/challengers/incumbent.json",
-      "sha256": "4b30be25735eb8217e24699e3c056bcc7dee28d2b1003afdb718a545117bb31d",
-      "bytes": 115476
+      "sha256": "488d90b72022e8278bdc9d0b93976bb57882ef81933a7829f2c3d8b3c368fea5",
+      "bytes": 114637
     }
   ]
 }
