@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-18T01:33:47+00:00",
+  "generatedAt": "2026-12-19T01:25:40+00:00",
   "mode": "live",
   "champion": {
     "key": "statistical",
     "version": "transparent-research-v4.0",
     "metrics": {
-      "totalReturn": 5.781045968022407,
-      "cagr": 0.252563091313581,
-      "sharpe": 0.6996347594365222,
-      "sortino": 1.34363084490602,
-      "maxDrawdown": -0.5925005019201423,
-      "volatility": 0.4717538155640552,
+      "totalReturn": 5.781047866580081,
+      "cagr": 0.25256313257153984,
+      "sharpe": 0.6996348136020203,
+      "sortino": 1.3436311033456638,
+      "maxDrawdown": -0.5925004913328309,
+      "volatility": 0.47175383901906365,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.08815956510667511,
-      "beta": 2.1320463354613963,
+      "alpha": 0.0881594357395031,
+      "beta": 2.1320466631985187,
       "observations": 34
     }
   },
@@ -21,15 +21,15 @@
     "key": "riskControlled",
     "version": "risk-controlled-v5.0",
     "metrics": {
-      "totalReturn": 0.5995463998816435,
-      "cagr": 0.05681660532514554,
-      "sharpe": 0.5739675585534657,
-      "sortino": 0.9036022159422306,
-      "maxDrawdown": -0.15439625451569594,
-      "volatility": 0.10638411639859947,
+      "totalReturn": 0.599546715740704,
+      "cagr": 0.05681662987659619,
+      "sharpe": 0.5739679519429998,
+      "sortino": 0.9036038973832883,
+      "maxDrawdown": -0.15439624260601237,
+      "volatility": 0.10638407645074888,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.002169868050906354,
-      "beta": 0.5190610511889968,
+      "alpha": 0.002169901113575512,
+      "beta": 0.5190606387007436,
       "observations": 34
     },
     "rules": {
@@ -48,9 +48,9 @@
             "JPM",
             "GS"
           ],
-          "grossExposure": 0.516608,
-          "cashWeight": 0.483392,
-          "maxPositionWeight": 0.103322,
+          "grossExposure": 0.516606,
+          "cashWeight": 0.483394,
+          "maxPositionWeight": 0.103321,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.232285,
           "dailyCvarProxy": 0.01559255
@@ -132,7 +132,7 @@
           "cashWeight": 0.756732,
           "maxPositionWeight": 0.048654,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.493282,
+          "estimatedAnnualVolatility": 0.493283,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -148,7 +148,7 @@
           "cashWeight": 0.732755,
           "maxPositionWeight": 0.053449,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.449026,
+          "estimatedAnnualVolatility": 0.449025,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -176,8 +176,8 @@
             "CAT",
             "GOOGL"
           ],
-          "grossExposure": 0.50282,
-          "cashWeight": 0.49718,
+          "grossExposure": 0.502819,
+          "cashWeight": 0.497181,
           "maxPositionWeight": 0.100564,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.238654,
@@ -308,7 +308,7 @@
           "cashWeight": 0.78212,
           "maxPositionWeight": 0.043576,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.550761,
+          "estimatedAnnualVolatility": 0.550762,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -400,9 +400,9 @@
             "NKE",
             "AAPL"
           ],
-          "grossExposure": 0.595773,
-          "cashWeight": 0.404227,
-          "maxPositionWeight": 0.119155,
+          "grossExposure": 0.595772,
+          "cashWeight": 0.404228,
+          "maxPositionWeight": 0.119154,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.201419,
           "dailyCvarProxy": 0.01559255
@@ -416,11 +416,11 @@
             "UNH",
             "HD"
           ],
-          "grossExposure": 0.606109,
-          "cashWeight": 0.393891,
-          "maxPositionWeight": 0.121222,
+          "grossExposure": 0.606107,
+          "cashWeight": 0.393893,
+          "maxPositionWeight": 0.121221,
           "spyAboveSma200": true,
-          "estimatedAnnualVolatility": 0.197984,
+          "estimatedAnnualVolatility": 0.197985,
           "dailyCvarProxy": 0.01559255
         },
         {
@@ -432,8 +432,8 @@
             "AAPL",
             "COST"
           ],
-          "grossExposure": 0.701937,
-          "cashWeight": 0.298063,
+          "grossExposure": 0.701936,
+          "cashWeight": 0.298064,
           "maxPositionWeight": 0.140387,
           "spyAboveSma200": true,
           "estimatedAnnualVolatility": 0.170956,
@@ -590,15 +590,15 @@
     "key": "statistical",
     "version": "transparent-research-v4.0",
     "metrics": {
-      "totalReturn": 5.781045968022407,
-      "cagr": 0.252563091313581,
-      "sharpe": 0.6996347594365222,
-      "sortino": 1.34363084490602,
-      "maxDrawdown": -0.5925005019201423,
-      "volatility": 0.4717538155640552,
+      "totalReturn": 5.781047866580081,
+      "cagr": 0.25256313257153984,
+      "sharpe": 0.6996348136020203,
+      "sortino": 1.3436311033456638,
+      "maxDrawdown": -0.5925004913328309,
+      "volatility": 0.47175383901906365,
       "hitRate": 0.6176470588235294,
-      "alpha": 0.08815956510667511,
-      "beta": 2.1320463354613963,
+      "alpha": 0.0881594357395031,
+      "beta": 2.1320466631985187,
       "observations": 34
     }
   },
@@ -611,15 +611,9 @@
   "qualifiedThisRun": false,
   "qualificationStreak": 0,
   "requiredStreak": 3,
-  "lastQualificationDate": "2026-12-18",
+  "lastQualificationDate": "2026-12-19",
   "decision": "Permanece como challenger hasta cumplir todos los criterios en tres ejecuciones diarias consecutivas.",
   "history": [
-    {
-      "date": "2026-11-19",
-      "qualified": false,
-      "streak": 0,
-      "champion": "statistical"
-    },
     {
       "date": "2026-11-20",
       "qualified": false,
@@ -790,6 +784,12 @@
     },
     {
       "date": "2026-12-18",
+      "qualified": false,
+      "streak": 0,
+      "champion": "statistical"
+    },
+    {
+      "date": "2026-12-19",
       "qualified": false,
       "streak": 0,
       "champion": "statistical"
