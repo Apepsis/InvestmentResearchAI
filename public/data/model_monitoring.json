@@ -1,66 +1,66 @@
 {
-  "generatedAt": "2026-12-22T03:24:17+00:00",
+  "generatedAt": "2026-12-23T02:34:59+00:00",
   "mode": "live",
   "status": "healthy",
   "data": {
     "predictionCoverage": 1.0,
     "predictionsPublished": 96,
     "predictionsExpected": 96,
-    "marketDataAgeHours": 0.019,
+    "marketDataAgeHours": 0.017,
     "providerErrors": 0
   },
   "featureDrift": {
-    "maximumAbsoluteShift": 1.18228,
+    "maximumAbsoluteShift": 1.18193,
     "thresholdWarning": 2.0,
     "thresholdCritical": 3.0,
     "topShifts": [
       {
         "feature": "spy_ret_60",
-        "referenceMean": 0.03581323,
+        "referenceMean": 0.03580911,
         "latestMean": -0.04859682,
-        "standardizedShift": -1.18228
+        "standardizedShift": -1.18193
       },
       {
         "feature": "spy_ret_20",
-        "referenceMean": 0.01233882,
+        "referenceMean": 0.01234004,
         "latestMean": 0.06386519,
-        "standardizedShift": 1.11597
+        "standardizedShift": 1.11567
       },
       {
         "feature": "drawdown_252",
-        "referenceMean": -0.11997834,
+        "referenceMean": -0.12001049,
         "latestMean": -0.2239336,
-        "standardizedShift": -0.80945
+        "standardizedShift": -0.80907
       },
       {
         "feature": "ret_5",
-        "referenceMean": 0.0045107,
+        "referenceMean": 0.00451822,
         "latestMean": 0.04153242,
-        "standardizedShift": 0.78813
+        "standardizedShift": 0.7878
       },
       {
         "feature": "spy_sma_200_ratio",
-        "referenceMean": 0.05499635,
-        "latestMean": -0.00054688,
-        "standardizedShift": -0.78777
+        "referenceMean": 0.05498861,
+        "latestMean": -0.00054689,
+        "standardizedShift": -0.78746
       },
       {
         "feature": "spy_vol_60",
-        "referenceMean": 0.16022251,
+        "referenceMean": 0.16026746,
         "latestMean": 0.22554164,
-        "standardizedShift": 0.68381
+        "standardizedShift": 0.68332
       },
       {
         "feature": "ret_60",
-        "referenceMean": 0.05408055,
-        "latestMean": -0.05723983,
-        "standardizedShift": -0.66282
+        "referenceMean": 0.05407485,
+        "latestMean": -0.05723984,
+        "standardizedShift": -0.66267
       },
       {
         "feature": "sma_200_ratio",
-        "referenceMean": 0.07443597,
+        "referenceMean": 0.07442708,
         "latestMean": -0.03750504,
-        "standardizedShift": -0.6137
+        "standardizedShift": -0.61353
       }
     ]
   },
