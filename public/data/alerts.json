@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-27T01:41:16+00:00",
+  "generatedAt": "2026-12-28T02:14:24+00:00",
   "mode": "live",
   "deliveryEnabled": true,
-  "deliveryStatus": "no-new-alerts",
-  "deliveryErrorClass": null,
+  "deliveryStatus": "failed",
+  "deliveryErrorClass": "SMTPServerDisconnected",
   "newAlertsSent": 0,
   "candidates": [
     {
@@ -12,11 +12,11 @@
       "severity": "info",
       "ticker": null,
       "title": "Nuevo Neural Champion promovido",
-      "message": "neural-v8-20260930-regularized-61fbb44671 aprobó los gates temporales, de calibración y múltiples ensayos.",
+      "message": "neural-v8-20260930-regularized-9287b660b4 aprobó los gates temporales, de calibración y múltiples ensayos.",
       "cooldownHours": 720
     }
   ],
-  "pendingAfterCooldown": 0,
+  "pendingAfterCooldown": 1,
   "history": [
     {
       "fingerprint": "318cfaa8f8e3c034ae66",
