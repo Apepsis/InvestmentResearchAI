@@ -1,74 +1,74 @@
 {
-  "generatedAt": "2026-12-31T02:51:12+00:00",
+  "generatedAt": "2027-01-01T02:52:18+00:00",
   "mode": "live",
   "status": "healthy",
   "data": {
     "predictionCoverage": 1.0,
     "predictionsPublished": 96,
     "predictionsExpected": 96,
-    "marketDataAgeHours": 0.011,
+    "marketDataAgeHours": 0.01,
     "providerErrors": 0
   },
   "featureDrift": {
-    "maximumAbsoluteShift": 1.27588,
+    "maximumAbsoluteShift": 1.46052,
     "thresholdWarning": 2.0,
     "thresholdCritical": 3.0,
     "topShifts": [
       {
         "feature": "spy_ret_60",
-        "referenceMean": 0.03579708,
-        "latestMean": -0.05529123,
-        "standardizedShift": -1.27588
+        "referenceMean": 0.03580416,
+        "latestMean": -0.06844078,
+        "standardizedShift": -1.46052
       },
       {
         "feature": "spy_sma_200_ratio",
-        "referenceMean": 0.05503493,
-        "latestMean": -0.00597374,
-        "standardizedShift": -0.86516
+        "referenceMean": 0.0550504,
+        "latestMean": -0.01482322,
+        "standardizedShift": -0.99111
       },
       {
         "feature": "drawdown_252",
-        "referenceMean": -0.12023078,
-        "latestMean": -0.22288455,
-        "standardizedShift": -0.79864
-      },
-      {
-        "feature": "volume_z_20",
-        "referenceMean": 0.00412771,
-        "latestMean": -0.80552833,
-        "standardizedShift": -0.76575
+        "referenceMean": -0.12023788,
+        "latestMean": -0.22668038,
+        "standardizedShift": -0.82814
       },
       {
         "feature": "spy_vol_60",
-        "referenceMean": 0.16037854,
-        "latestMean": 0.22608819,
-        "standardizedShift": 0.68869
+        "referenceMean": 0.16036075,
+        "latestMean": 0.22622974,
+        "standardizedShift": 0.69052
       },
       {
         "feature": "sma_200_ratio",
-        "referenceMean": 0.07435095,
-        "latestMean": -0.0403147,
-        "standardizedShift": -0.62766
+        "referenceMean": 0.07434822,
+        "latestMean": -0.04569041,
+        "standardizedShift": -0.65706
+      },
+      {
+        "feature": "spy_ret_20",
+        "referenceMean": 0.01228468,
+        "latestMean": -0.0177185,
+        "standardizedShift": -0.64992
       },
       {
         "feature": "ret_60",
-        "referenceMean": 0.05397548,
-        "latestMean": -0.04314962,
-        "standardizedShift": -0.57755
+        "referenceMean": 0.05396974,
+        "latestMean": -0.05396804,
+        "standardizedShift": -0.64182
       },
       {
         "feature": "sma_50_ratio",
-        "referenceMean": 0.01810264,
-        "latestMean": -0.0278996,
-        "standardizedShift": -0.55327
+        "referenceMean": 0.01808928,
+        "latestMean": -0.03179627,
+        "standardizedShift": -0.59999
       }
     ]
   },
   "performance": {
-    "evaluatedPredictions": 5655,
+    "evaluatedPredictions": 5749,
     "recentWindow": 120,
-    "accuracy": 0.508333,
-    "brierScore": 0.248878,
+    "accuracy": 0.491667,
+    "brierScore": 0.248682,
     "minimumWindowForAlert": 30
   },
   "governance": {
