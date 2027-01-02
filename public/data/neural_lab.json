@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T02:52:16+00:00",
+  "generatedAt": "2027-01-02T02:45:25+00:00",
   "mode": "live",
   "modelFamily": "persistent-neural-research-v8",
   "status": "neural-champion",
   "hypothesis": "Una red pequeña y persistente puede mejorar probabilidades fuera de muestra frente a la regresión logística sin usar información futura.",
   "active": {
     "role": "champion",
-    "version": "neural-v8-20261006-regularized-a2f10aa7ee",
-    "artifactHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-    "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+    "version": "neural-v8-20261006-regularized-7cc26cf63a",
+    "artifactHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+    "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
     "architecture": {
       "input": 15,
       "hidden": [
@@ -35,28 +35,28 @@
     "metrics": {
       "rows": 12512,
       "probabilities": 37536,
-      "brierScore": 0.25161483,
-      "logLoss": 0.69638838,
+      "brierScore": 0.25161482,
+      "logLoss": 0.69638837,
       "accuracy": 0.4747176,
-      "ece": 0.03930922,
+      "ece": 0.03930912,
       "perHorizon": {
         "5": {
           "brierScore": 0.25032983,
-          "logLoss": 0.69380741,
+          "logLoss": 0.6938074,
           "accuracy": 0.48976982,
-          "ece": 0.01968888
+          "ece": 0.01968883
         },
         "20": {
-          "brierScore": 0.25151315,
-          "logLoss": 0.69617795,
+          "brierScore": 0.25151313,
+          "logLoss": 0.69617791,
           "accuracy": 0.47898018,
-          "ece": 0.03584096
+          "ece": 0.03584082
         },
         "60": {
-          "brierScore": 0.25300151,
-          "logLoss": 0.6991798,
+          "brierScore": 0.2530015,
+          "logLoss": 0.69917979,
           "accuracy": 0.45540281,
-          "ece": 0.0623978
+          "ece": 0.06239771
         }
       },
       "temporalBlockWinRate": 1.0
@@ -67,28 +67,28 @@
     "metrics": {
       "rows": 12512,
       "probabilities": 37536,
-      "brierScore": 0.25161483,
-      "logLoss": 0.69638838,
+      "brierScore": 0.25161482,
+      "logLoss": 0.69638837,
       "accuracy": 0.4747176,
-      "ece": 0.03930922,
+      "ece": 0.03930912,
       "perHorizon": {
         "5": {
           "brierScore": 0.25032983,
-          "logLoss": 0.69380741,
+          "logLoss": 0.6938074,
           "accuracy": 0.48976982,
-          "ece": 0.01968888
+          "ece": 0.01968883
         },
         "20": {
-          "brierScore": 0.25151315,
-          "logLoss": 0.69617795,
+          "brierScore": 0.25151313,
+          "logLoss": 0.69617791,
           "accuracy": 0.47898018,
-          "ece": 0.03584096
+          "ece": 0.03584082
         },
         "60": {
-          "brierScore": 0.25300151,
-          "logLoss": 0.6991798,
+          "brierScore": 0.2530015,
+          "logLoss": 0.69917979,
           "accuracy": 0.45540281,
-          "ece": 0.0623978
+          "ece": 0.06239771
         }
       },
       "temporalBlockWinRate": 1.0
@@ -96,74 +96,74 @@
     "fit": {
       "5": {
         "coefficients": [
-          -0.02970677,
-          0.01832155,
-          0.00385179,
-          -0.02320978,
-          0.02537929,
-          0.01064466,
-          -0.00940448,
-          -0.0052358,
-          -0.02248721,
+          -0.02970682,
+          0.01832152,
+          0.0038518,
+          -0.02320979,
+          0.02537932,
+          0.01064472,
+          -0.0094046,
+          -0.00523594,
+          -0.02248719,
           -0.00760175,
-          -0.01997239,
-          -0.01922349,
-          -0.01991081,
-          -0.01872544,
-          -0.01041321
+          -0.01997241,
+          -0.01922351,
+          -0.01991076,
+          -0.0187252,
+          -0.01041284
         ],
-        "calibrationSlope": 0.99112355,
-        "calibrationIntercept": -0.00503398
+        "calibrationSlope": 0.99112365,
+        "calibrationIntercept": -0.00503393
       },
       "20": {
         "coefficients": [
-          -0.00109377,
-          -0.0020447,
-          0.03044901,
-          -0.01857066,
-          0.0221672,
+          -0.00109378,
+          -0.00204469,
+          0.03044903,
+          -0.01857068,
+          0.02216723,
           0.0196807,
-          -0.01416476,
-          -0.0143502,
-          -0.06280248,
-          0.00115326,
-          -0.02482222,
-          -0.02267797,
-          -0.02460311,
-          -0.02437462,
-          -0.03513762
+          -0.0141649,
+          -0.01435037,
+          -0.06280243,
+          0.00115325,
+          -0.02482224,
+          -0.02267799,
+          -0.02460306,
+          -0.02437438,
+          -0.03513706
         ],
-        "calibrationSlope": 0.96325828,
-        "calibrationIntercept": -0.02946309
+        "calibrationSlope": 0.96325887,
+        "calibrationIntercept": -0.02946311
       },
       "60": {
         "coefficients": [
-          -0.01907719,
-          -0.0004177,
-          0.05189152,
-          -0.00274212,
-          0.00796375,
-          0.03174781,
-          0.0145841,
-          -0.04629897,
-          -0.09662088,
-          0.00597241,
-          -0.03229011,
-          0.01514263,
-          -0.00048724,
-          -0.02081293,
-          0.00184651
+          -0.0190772,
+          -0.00041771,
+          0.05189154,
+          -0.00274211,
+          0.00796374,
+          0.03174786,
+          0.01458392,
+          -0.04629924,
+          -0.09662071,
+          0.0059724,
+          -0.03229009,
+          0.01514256,
+          -0.00048729,
+          -0.02081278,
+          0.0018477
         ],
-        "calibrationSlope": 0.96219682,
-        "calibrationIntercept": -0.02093639
+        "calibrationSlope": 0.96219771,
+        "calibrationIntercept": -0.02093635
       }
     }
   },
   "bestChallenger": {
-    "version": "neural-v8-20261006-regularized-a2f10aa7ee",
+    "version": "neural-v8-20261006-regularized-7cc26cf63a",
     "candidateKind": "regularized",
     "parentVersion": null,
-    "artifactHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
+    "artifactHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
     "metrics": {
       "rows": 12512,
       "probabilities": 37536,
@@ -198,7 +198,7 @@
           "start": "2025-03-18",
           "end": "2025-08-06",
           "candidateBrier": 0.2500524,
-          "referenceBrier": 0.25133302,
+          "referenceBrier": 0.25133298,
           "won": true
         },
         {
@@ -206,7 +206,7 @@
           "start": "2025-08-07",
           "end": "2025-12-24",
           "candidateBrier": 0.25026417,
-          "referenceBrier": 0.25047128,
+          "referenceBrier": 0.25047129,
           "won": true
         },
         {
@@ -214,7 +214,7 @@
           "start": "2025-12-26",
           "end": "2026-05-18",
           "candidateBrier": 0.251149,
-          "referenceBrier": 0.25264437,
+          "referenceBrier": 0.25264432,
           "won": true
         },
         {
@@ -222,7 +222,7 @@
           "start": "2026-05-19",
           "end": "2026-10-06",
           "candidateBrier": 0.25024677,
-          "referenceBrier": 0.25201473,
+          "referenceBrier": 0.25201477,
           "won": true
         }
       ],
@@ -242,10 +242,10 @@
   },
   "candidates": [
     {
-      "version": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "version": "neural-v8-20261006-regularized-7cc26cf63a",
       "candidateKind": "regularized",
       "parentVersion": null,
-      "artifactHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
+      "artifactHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
       "metrics": {
         "rows": 12512,
         "probabilities": 37536,
@@ -280,7 +280,7 @@
             "start": "2025-03-18",
             "end": "2025-08-06",
             "candidateBrier": 0.2500524,
-            "referenceBrier": 0.25133302,
+            "referenceBrier": 0.25133298,
             "won": true
           },
           {
@@ -288,7 +288,7 @@
             "start": "2025-08-07",
             "end": "2025-12-24",
             "candidateBrier": 0.25026417,
-            "referenceBrier": 0.25047128,
+            "referenceBrier": 0.25047129,
             "won": true
           },
           {
@@ -296,7 +296,7 @@
             "start": "2025-12-26",
             "end": "2026-05-18",
             "candidateBrier": 0.251149,
-            "referenceBrier": 0.25264437,
+            "referenceBrier": 0.25264432,
             "won": true
           },
           {
@@ -304,7 +304,7 @@
             "start": "2026-05-19",
             "end": "2026-10-06",
             "candidateBrier": 0.25024677,
-            "referenceBrier": 0.25201473,
+            "referenceBrier": 0.25201477,
             "won": true
           }
         ],
@@ -323,35 +323,35 @@
       "source": "trained-this-run"
     },
     {
-      "version": "neural-v8-20261006-cold-09a662c270",
+      "version": "neural-v8-20261006-cold-05d1e624b5",
       "candidateKind": "cold",
       "parentVersion": null,
-      "artifactHash": "sha256:5736008eb6fb2e0fba05f1a45adda724bc52e39ec2e377a5d5e8c8722a0295ff",
+      "artifactHash": "sha256:753b6484ab369bb4fbcf819b9a314f727baf019b4a4ec90ccdf91f9e6509db41",
       "metrics": {
         "rows": 12512,
         "probabilities": 37536,
         "brierScore": 0.25193039,
-        "logLoss": 0.69703567,
+        "logLoss": 0.69703565,
         "accuracy": 0.4862532,
-        "ece": 0.0301928,
+        "ece": 0.03019272,
         "perHorizon": {
           "5": {
-            "brierScore": 0.25041836,
-            "logLoss": 0.69398467,
+            "brierScore": 0.25041835,
+            "logLoss": 0.69398465,
             "accuracy": 0.49496483,
-            "ece": 0.01397357
+            "ece": 0.01397352
           },
           "20": {
-            "brierScore": 0.25098487,
-            "logLoss": 0.69512437,
+            "brierScore": 0.25098484,
+            "logLoss": 0.69512431,
             "accuracy": 0.49608376,
-            "ece": 0.02573345
+            "ece": 0.02573328
           },
           "60": {
-            "brierScore": 0.25438795,
-            "logLoss": 0.70199798,
+            "brierScore": 0.25438796,
+            "logLoss": 0.701998,
             "accuracy": 0.467711,
-            "ece": 0.05631142
+            "ece": 0.05631131
           }
         },
         "temporalBlockWinRate": 0.25,
@@ -360,8 +360,8 @@
             "block": 1,
             "start": "2025-03-18",
             "end": "2025-08-06",
-            "candidateBrier": 0.25188151,
-            "referenceBrier": 0.25133302,
+            "candidateBrier": 0.25188145,
+            "referenceBrier": 0.25133298,
             "won": false
           },
           {
@@ -369,27 +369,27 @@
             "start": "2025-08-07",
             "end": "2025-12-24",
             "candidateBrier": 0.2498402,
-            "referenceBrier": 0.25047128,
+            "referenceBrier": 0.25047129,
             "won": true
           },
           {
             "block": 3,
             "start": "2025-12-26",
             "end": "2026-05-18",
-            "candidateBrier": 0.25302597,
-            "referenceBrier": 0.25264437,
+            "candidateBrier": 0.25302589,
+            "referenceBrier": 0.25264432,
             "won": false
           },
           {
             "block": 4,
             "start": "2026-05-19",
             "end": "2026-10-06",
-            "candidateBrier": 0.25298466,
-            "referenceBrier": 0.25201473,
+            "candidateBrier": 0.25298475,
+            "referenceBrier": 0.25201477,
             "won": false
           }
         ],
-        "meanEnsembleDisagreement": 0.00652178
+        "meanEnsembleDisagreement": 0.00652177
       },
       "promotionChecks": {
         "minimumShadowSample": true,
@@ -404,7 +404,7 @@
       "source": "trained-this-run"
     }
   ],
-  "decision": "neural-v8-20261006-regularized-a2f10aa7ee fue promovido: superó todos los gates temporales y ajustados por 2 ensayos.",
+  "decision": "neural-v8-20261006-regularized-7cc26cf63a fue promovido: superó todos los gates temporales y ajustados por 2 ensayos.",
   "promotedThisRun": true,
   "governance": {
     "trialCount": 2,
@@ -428,7 +428,7 @@
   },
   "currentPredictions": [
     {
-      "id": "2026-12-31:AAPL:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AAPL:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AAPL",
       "horizonSessions": 5,
@@ -442,11 +442,11 @@
       },
       "initialPrice": 337.329987,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001298,
       "decisionThreshold": 0.5,
@@ -494,7 +494,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AAPL:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AAPL:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AAPL",
       "horizonSessions": 20,
@@ -508,11 +508,11 @@
       },
       "initialPrice": 337.329987,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -4.372e-05,
       "decisionThreshold": 0.5,
@@ -560,7 +560,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AAPL:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AAPL:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AAPL",
       "horizonSessions": 60,
@@ -574,11 +574,11 @@
       },
       "initialPrice": 337.329987,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00015435,
       "decisionThreshold": 0.5,
@@ -626,7 +626,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ADBE:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ADBE:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ADBE",
       "horizonSessions": 5,
@@ -640,11 +640,11 @@
       },
       "initialPrice": 202.199997,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -9.779e-05,
       "decisionThreshold": 0.5,
@@ -666,7 +666,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": 5.91e-06,
+          "probabilityContribution": 5.9e-06,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -676,7 +676,7 @@
         },
         {
           "feature": "spy_sma_200_ratio",
-          "probabilityContribution": 3.58e-06,
+          "probabilityContribution": 3.57e-06,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -692,7 +692,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ADBE:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ADBE:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ADBE",
       "horizonSessions": 20,
@@ -706,18 +706,18 @@
       },
       "initialPrice": 202.199997,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": 3.225e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "drawdown_252",
-          "probabilityContribution": 7.401e-05,
+          "probabilityContribution": 7.4e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -727,7 +727,7 @@
         },
         {
           "feature": "ret_60",
-          "probabilityContribution": -1.626e-05,
+          "probabilityContribution": -1.625e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -758,7 +758,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ADBE:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ADBE:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ADBE",
       "horizonSessions": 60,
@@ -772,18 +772,18 @@
       },
       "initialPrice": 202.199997,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -5.24e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "drawdown_252",
-          "probabilityContribution": 9.97e-05,
+          "probabilityContribution": 9.969e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -824,7 +824,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMD:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMD:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMD",
       "horizonSessions": 5,
@@ -838,11 +838,11 @@
       },
       "initialPrice": 466.369995,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001632,
       "decisionThreshold": 0.5,
@@ -854,7 +854,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": -1.644e-05,
+          "probabilityContribution": -1.643e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -890,7 +890,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMD:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMD:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMD",
       "horizonSessions": 20,
@@ -904,11 +904,11 @@
       },
       "initialPrice": 466.369995,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012462,
       "decisionThreshold": 0.5,
@@ -956,7 +956,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMD:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMD:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMD",
       "horizonSessions": 60,
@@ -970,11 +970,11 @@
       },
       "initialPrice": 466.369995,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00025764,
       "decisionThreshold": 0.5,
@@ -1022,7 +1022,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMZN:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMZN:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMZN",
       "horizonSessions": 5,
@@ -1036,11 +1036,11 @@
       },
       "initialPrice": 270.019989,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00014015,
       "decisionThreshold": 0.5,
@@ -1088,7 +1088,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMZN:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMZN:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMZN",
       "horizonSessions": 20,
@@ -1102,11 +1102,11 @@
       },
       "initialPrice": 270.019989,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -6.968e-05,
       "decisionThreshold": 0.5,
@@ -1154,7 +1154,7 @@
       ]
     },
     {
-      "id": "2026-12-31:AMZN:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:AMZN:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "AMZN",
       "horizonSessions": 60,
@@ -1168,11 +1168,11 @@
       },
       "initialPrice": 270.019989,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001865,
       "decisionThreshold": 0.5,
@@ -1220,7 +1220,7 @@
       ]
     },
     {
-      "id": "2026-12-31:BAC:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:BAC:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "BAC",
       "horizonSessions": 5,
@@ -1234,11 +1234,11 @@
       },
       "initialPrice": 46.490002,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011499,
       "decisionThreshold": 0.5,
@@ -1286,7 +1286,7 @@
       ]
     },
     {
-      "id": "2026-12-31:BAC:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:BAC:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "BAC",
       "horizonSessions": 20,
@@ -1300,11 +1300,11 @@
       },
       "initialPrice": 46.490002,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -8.99e-06,
       "decisionThreshold": 0.5,
@@ -1352,7 +1352,7 @@
       ]
     },
     {
-      "id": "2026-12-31:BAC:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:BAC:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "BAC",
       "horizonSessions": 60,
@@ -1366,11 +1366,11 @@
       },
       "initialPrice": 46.490002,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010706,
       "decisionThreshold": 0.5,
@@ -1418,7 +1418,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CAT:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CAT:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CAT",
       "horizonSessions": 5,
@@ -1432,11 +1432,11 @@
       },
       "initialPrice": 567.73999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001164,
       "decisionThreshold": 0.5,
@@ -1484,7 +1484,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CAT:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CAT:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CAT",
       "horizonSessions": 20,
@@ -1498,11 +1498,11 @@
       },
       "initialPrice": 567.73999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -1.316e-05,
       "decisionThreshold": 0.5,
@@ -1550,13 +1550,13 @@
       ]
     },
     {
-      "id": "2026-12-31:CAT:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CAT:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CAT",
       "horizonSessions": 60,
-      "probability": 0.51438694,
+      "probability": 0.51438693,
       "uncertainty": {
-        "low": 0.02438694,
+        "low": 0.02438693,
         "high": 1,
         "ensembleStd": 0.00075935,
         "conformalRadius80": 0.51429318,
@@ -1564,13 +1564,13 @@
       },
       "initialPrice": 567.73999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.0001103,
+      "changeFromPrevious": -0.00011031,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -1616,7 +1616,7 @@
       ]
     },
     {
-      "id": "2026-12-31:COST:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:COST:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "COST",
       "horizonSessions": 5,
@@ -1630,11 +1630,11 @@
       },
       "initialPrice": 1051.369995,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012225,
       "decisionThreshold": 0.5,
@@ -1682,7 +1682,7 @@
       ]
     },
     {
-      "id": "2026-12-31:COST:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:COST:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "COST",
       "horizonSessions": 20,
@@ -1696,11 +1696,11 @@
       },
       "initialPrice": 1051.369995,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -2.615e-05,
       "decisionThreshold": 0.5,
@@ -1748,7 +1748,7 @@
       ]
     },
     {
-      "id": "2026-12-31:COST:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:COST:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "COST",
       "horizonSessions": 60,
@@ -1756,17 +1756,17 @@
       "uncertainty": {
         "low": 0.02436665,
         "high": 1,
-        "ensembleStd": 0.00073419,
+        "ensembleStd": 0.00073418,
         "conformalRadius80": 0.51429318,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 1051.369995,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013059,
       "decisionThreshold": 0.5,
@@ -1814,7 +1814,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CRM:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CRM:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CRM",
       "horizonSessions": 5,
@@ -1822,17 +1822,17 @@
       "uncertainty": {
         "low": 0.01051557,
         "high": 0.99051557,
-        "ensembleStd": 0.00137076,
+        "ensembleStd": 0.00137077,
         "conformalRadius80": 0.5004702,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 152.529999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010363,
       "decisionThreshold": 0.5,
@@ -1880,27 +1880,27 @@
       ]
     },
     {
-      "id": "2026-12-31:CRM:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CRM:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CRM",
       "horizonSessions": 20,
-      "probability": 0.49982728,
+      "probability": 0.49982727,
       "uncertainty": {
-        "low": 0.00982728,
-        "high": 0.98982728,
+        "low": 0.00982727,
+        "high": 0.98982727,
         "ensembleStd": 0.00026034,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 152.529999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": 1.966e-05,
+      "changeFromPrevious": 1.965e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -1946,7 +1946,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CRM:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CRM:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CRM",
       "horizonSessions": 60,
@@ -1954,17 +1954,17 @@
       "uncertainty": {
         "low": 0.02442592,
         "high": 1,
-        "ensembleStd": 0.00080837,
+        "ensembleStd": 0.00080836,
         "conformalRadius80": 0.51429318,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 152.529999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.132e-05,
       "decisionThreshold": 0.5,
@@ -2012,7 +2012,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CVX:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CVX:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CVX",
       "horizonSessions": 5,
@@ -2026,11 +2026,11 @@
       },
       "initialPrice": 215.869995,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012745,
       "decisionThreshold": 0.5,
@@ -2078,7 +2078,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CVX:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CVX:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CVX",
       "horizonSessions": 20,
@@ -2092,11 +2092,11 @@
       },
       "initialPrice": 215.869995,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.947e-05,
       "decisionThreshold": 0.5,
@@ -2144,7 +2144,7 @@
       ]
     },
     {
-      "id": "2026-12-31:CVX:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:CVX:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "CVX",
       "horizonSessions": 60,
@@ -2158,11 +2158,11 @@
       },
       "initialPrice": 215.869995,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00014612,
       "decisionThreshold": 0.5,
@@ -2210,7 +2210,7 @@
       ]
     },
     {
-      "id": "2026-12-31:DIS:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:DIS:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "DIS",
       "horizonSessions": 5,
@@ -2224,11 +2224,11 @@
       },
       "initialPrice": 133.119995,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012469,
       "decisionThreshold": 0.5,
@@ -2276,7 +2276,7 @@
       ]
     },
     {
-      "id": "2026-12-31:DIS:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:DIS:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "DIS",
       "horizonSessions": 20,
@@ -2290,11 +2290,11 @@
       },
       "initialPrice": 133.119995,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.306e-05,
       "decisionThreshold": 0.5,
@@ -2342,7 +2342,7 @@
       ]
     },
     {
-      "id": "2026-12-31:DIS:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:DIS:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "DIS",
       "horizonSessions": 60,
@@ -2356,11 +2356,11 @@
       },
       "initialPrice": 133.119995,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013817,
       "decisionThreshold": 0.5,
@@ -2408,7 +2408,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GE:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GE:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GE",
       "horizonSessions": 5,
@@ -2422,18 +2422,18 @@
       },
       "initialPrice": 340.959991,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013126,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "spy_ret_20",
-          "probabilityContribution": 1.008e-05,
+          "probabilityContribution": 1.007e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -2474,7 +2474,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GE:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GE:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GE",
       "horizonSessions": 20,
@@ -2488,11 +2488,11 @@
       },
       "initialPrice": 340.959991,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -4.83e-05,
       "decisionThreshold": 0.5,
@@ -2540,7 +2540,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GE:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GE:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GE",
       "horizonSessions": 60,
@@ -2554,11 +2554,11 @@
       },
       "initialPrice": 340.959991,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00015803,
       "decisionThreshold": 0.5,
@@ -2606,7 +2606,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GOOGL:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GOOGL:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GOOGL",
       "horizonSessions": 5,
@@ -2620,11 +2620,11 @@
       },
       "initialPrice": 281.25,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012265,
       "decisionThreshold": 0.5,
@@ -2672,7 +2672,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GOOGL:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GOOGL:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GOOGL",
       "horizonSessions": 20,
@@ -2686,11 +2686,11 @@
       },
       "initialPrice": 281.25,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -2.757e-05,
       "decisionThreshold": 0.5,
@@ -2738,7 +2738,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GOOGL:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GOOGL:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GOOGL",
       "horizonSessions": 60,
@@ -2752,11 +2752,11 @@
       },
       "initialPrice": 281.25,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013065,
       "decisionThreshold": 0.5,
@@ -2804,7 +2804,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GS:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GS:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GS",
       "horizonSessions": 5,
@@ -2818,11 +2818,11 @@
       },
       "initialPrice": 797.02002,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011726,
       "decisionThreshold": 0.5,
@@ -2870,7 +2870,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GS:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GS:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GS",
       "horizonSessions": 20,
@@ -2884,11 +2884,11 @@
       },
       "initialPrice": 797.02002,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -1.454e-05,
       "decisionThreshold": 0.5,
@@ -2915,7 +2915,7 @@
         },
         {
           "feature": "spy_ret_60",
-          "probabilityContribution": 7.39e-06,
+          "probabilityContribution": 7.38e-06,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -2936,7 +2936,7 @@
       ]
     },
     {
-      "id": "2026-12-31:GS:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:GS:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "GS",
       "horizonSessions": 60,
@@ -2950,11 +2950,11 @@
       },
       "initialPrice": 797.02002,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011375,
       "decisionThreshold": 0.5,
@@ -3002,7 +3002,7 @@
       ]
     },
     {
-      "id": "2026-12-31:HD:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:HD:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "HD",
       "horizonSessions": 5,
@@ -3010,17 +3010,17 @@
       "uncertainty": {
         "low": 0.01050441,
         "high": 0.99050441,
-        "ensembleStd": 0.00138654,
+        "ensembleStd": 0.00138655,
         "conformalRadius80": 0.5004702,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 319.859985,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011479,
       "decisionThreshold": 0.5,
@@ -3068,7 +3068,7 @@
       ]
     },
     {
-      "id": "2026-12-31:HD:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:HD:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "HD",
       "horizonSessions": 20,
@@ -3082,11 +3082,11 @@
       },
       "initialPrice": 319.859985,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.41e-06,
       "decisionThreshold": 0.5,
@@ -3134,7 +3134,7 @@
       ]
     },
     {
-      "id": "2026-12-31:HD:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:HD:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "HD",
       "horizonSessions": 60,
@@ -3142,17 +3142,17 @@
       "uncertainty": {
         "low": 0.02439088,
         "high": 1,
-        "ensembleStd": 0.00076427,
+        "ensembleStd": 0.00076426,
         "conformalRadius80": 0.51429318,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 319.859985,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010636,
       "decisionThreshold": 0.5,
@@ -3200,7 +3200,7 @@
       ]
     },
     {
-      "id": "2026-12-31:INTC:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:INTC:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "INTC",
       "horizonSessions": 5,
@@ -3214,11 +3214,11 @@
       },
       "initialPrice": 55.52,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001315,
       "decisionThreshold": 0.5,
@@ -3266,7 +3266,7 @@
       ]
     },
     {
-      "id": "2026-12-31:INTC:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:INTC:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "INTC",
       "horizonSessions": 20,
@@ -3280,11 +3280,11 @@
       },
       "initialPrice": 55.52,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -4.941e-05,
       "decisionThreshold": 0.5,
@@ -3316,7 +3316,7 @@
         },
         {
           "feature": "sma_50_ratio",
-          "probabilityContribution": 1.034e-05,
+          "probabilityContribution": 1.033e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3332,13 +3332,13 @@
       ]
     },
     {
-      "id": "2026-12-31:INTC:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:INTC:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "INTC",
       "horizonSessions": 60,
-      "probability": 0.51434034,
+      "probability": 0.51434035,
       "uncertainty": {
-        "low": 0.02434034,
+        "low": 0.02434035,
         "high": 1,
         "ensembleStd": 0.00070196,
         "conformalRadius80": 0.51429318,
@@ -3346,18 +3346,18 @@
       },
       "initialPrice": 55.52,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.0001569,
+      "changeFromPrevious": -0.00015689,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "drawdown_252",
-          "probabilityContribution": 0.00016363,
+          "probabilityContribution": 0.00016362,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3398,7 +3398,7 @@
       ]
     },
     {
-      "id": "2026-12-31:JNJ:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JNJ:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JNJ",
       "horizonSessions": 5,
@@ -3412,11 +3412,11 @@
       },
       "initialPrice": 257.089996,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012624,
       "decisionThreshold": 0.5,
@@ -3464,7 +3464,7 @@
       ]
     },
     {
-      "id": "2026-12-31:JNJ:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JNJ:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JNJ",
       "horizonSessions": 20,
@@ -3478,11 +3478,11 @@
       },
       "initialPrice": 257.089996,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.496e-05,
       "decisionThreshold": 0.5,
@@ -3530,27 +3530,27 @@
       ]
     },
     {
-      "id": "2026-12-31:JNJ:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JNJ:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JNJ",
       "horizonSessions": 60,
-      "probability": 0.51435427,
+      "probability": 0.51435426,
       "uncertainty": {
-        "low": 0.02435427,
+        "low": 0.02435426,
         "high": 1,
-        "ensembleStd": 0.00071896,
+        "ensembleStd": 0.00071895,
         "conformalRadius80": 0.51429318,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 257.089996,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.00014297,
+      "changeFromPrevious": -0.00014298,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -3596,7 +3596,7 @@
       ]
     },
     {
-      "id": "2026-12-31:JPM:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JPM:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JPM",
       "horizonSessions": 5,
@@ -3610,11 +3610,11 @@
       },
       "initialPrice": 305.290009,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012436,
       "decisionThreshold": 0.5,
@@ -3662,7 +3662,7 @@
       ]
     },
     {
-      "id": "2026-12-31:JPM:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JPM:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JPM",
       "horizonSessions": 20,
@@ -3676,11 +3676,11 @@
       },
       "initialPrice": 305.290009,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.084e-05,
       "decisionThreshold": 0.5,
@@ -3692,7 +3692,7 @@
         },
         {
           "feature": "ret_60",
-          "probabilityContribution": -1.04e-05,
+          "probabilityContribution": -1.039e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3728,13 +3728,13 @@
       ]
     },
     {
-      "id": "2026-12-31:JPM:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:JPM:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "JPM",
       "horizonSessions": 60,
-      "probability": 0.51436032,
+      "probability": 0.51436031,
       "uncertainty": {
-        "low": 0.02436032,
+        "low": 0.02436031,
         "high": 1,
         "ensembleStd": 0.00072638,
         "conformalRadius80": 0.51429318,
@@ -3742,18 +3742,18 @@
       },
       "initialPrice": 305.290009,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.00013692,
+      "changeFromPrevious": -0.00013693,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "spy_ret_20",
-          "probabilityContribution": 2.926e-05,
+          "probabilityContribution": 2.925e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3778,7 +3778,7 @@
         },
         {
           "feature": "spy_ret_60",
-          "probabilityContribution": 8.25e-06,
+          "probabilityContribution": 8.24e-06,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3794,7 +3794,7 @@
       ]
     },
     {
-      "id": "2026-12-31:LLY:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:LLY:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "LLY",
       "horizonSessions": 5,
@@ -3808,11 +3808,11 @@
       },
       "initialPrice": 1326.72998,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012465,
       "decisionThreshold": 0.5,
@@ -3860,27 +3860,27 @@
       ]
     },
     {
-      "id": "2026-12-31:LLY:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:LLY:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "LLY",
       "horizonSessions": 20,
-      "probability": 0.49977639,
+      "probability": 0.49977638,
       "uncertainty": {
-        "low": 0.00977639,
-        "high": 0.98977639,
+        "low": 0.00977638,
+        "high": 0.98977638,
         "ensembleStd": 0.00027123,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 1326.72998,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -3.123e-05,
+      "changeFromPrevious": -3.124e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -3895,7 +3895,7 @@
         },
         {
           "feature": "drawdown_252",
-          "probabilityContribution": -1.315e-05,
+          "probabilityContribution": -1.314e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3926,7 +3926,7 @@
       ]
     },
     {
-      "id": "2026-12-31:LLY:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:LLY:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "LLY",
       "horizonSessions": 60,
@@ -3940,23 +3940,23 @@
       },
       "initialPrice": 1326.72998,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013798,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "spy_ret_20",
-          "probabilityContribution": 2.926e-05,
+          "probabilityContribution": 2.925e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": 1.907e-05,
+          "probabilityContribution": 1.906e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -3992,7 +3992,7 @@
       ]
     },
     {
-      "id": "2026-12-31:MCD:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MCD:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MCD",
       "horizonSessions": 5,
@@ -4006,11 +4006,11 @@
       },
       "initialPrice": 288.549988,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011319,
       "decisionThreshold": 0.5,
@@ -4058,27 +4058,27 @@
       ]
     },
     {
-      "id": "2026-12-31:MCD:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MCD:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MCD",
       "horizonSessions": 20,
-      "probability": 0.49980165,
+      "probability": 0.49980164,
       "uncertainty": {
-        "low": 0.00980165,
-        "high": 0.98980165,
+        "low": 0.00980164,
+        "high": 0.98980164,
         "ensembleStd": 0.00026343,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 288.549988,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -5.97e-06,
+      "changeFromPrevious": -5.98e-06,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -4124,7 +4124,7 @@
       ]
     },
     {
-      "id": "2026-12-31:MCD:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MCD:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MCD",
       "horizonSessions": 60,
@@ -4138,11 +4138,11 @@
       },
       "initialPrice": 288.549988,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010157,
       "decisionThreshold": 0.5,
@@ -4154,7 +4154,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": 2.398e-05,
+          "probabilityContribution": 2.397e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -4190,7 +4190,7 @@
       ]
     },
     {
-      "id": "2026-12-31:META:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:META:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "META",
       "horizonSessions": 5,
@@ -4204,11 +4204,11 @@
       },
       "initialPrice": 703.130005,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00014286,
       "decisionThreshold": 0.5,
@@ -4256,7 +4256,7 @@
       ]
     },
     {
-      "id": "2026-12-31:META:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:META:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "META",
       "horizonSessions": 20,
@@ -4270,11 +4270,11 @@
       },
       "initialPrice": 703.130005,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.62e-05,
       "decisionThreshold": 0.5,
@@ -4322,7 +4322,7 @@
       ]
     },
     {
-      "id": "2026-12-31:META:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:META:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "META",
       "horizonSessions": 60,
@@ -4336,11 +4336,11 @@
       },
       "initialPrice": 703.130005,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00019445,
       "decisionThreshold": 0.5,
@@ -4388,7 +4388,7 @@
       ]
     },
     {
-      "id": "2026-12-31:MSFT:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MSFT:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MSFT",
       "horizonSessions": 5,
@@ -4402,11 +4402,11 @@
       },
       "initialPrice": 457.309998,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012855,
       "decisionThreshold": 0.5,
@@ -4454,7 +4454,7 @@
       ]
     },
     {
-      "id": "2026-12-31:MSFT:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MSFT:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MSFT",
       "horizonSessions": 20,
@@ -4468,11 +4468,11 @@
       },
       "initialPrice": 457.309998,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -4.108e-05,
       "decisionThreshold": 0.5,
@@ -4520,7 +4520,7 @@
       ]
     },
     {
-      "id": "2026-12-31:MSFT:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:MSFT:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "MSFT",
       "horizonSessions": 60,
@@ -4534,11 +4534,11 @@
       },
       "initialPrice": 457.309998,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00015018,
       "decisionThreshold": 0.5,
@@ -4586,7 +4586,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NFLX:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NFLX:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NFLX",
       "horizonSessions": 5,
@@ -4600,11 +4600,11 @@
       },
       "initialPrice": 62.34,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -9.901e-05,
       "decisionThreshold": 0.5,
@@ -4652,27 +4652,27 @@
       ]
     },
     {
-      "id": "2026-12-31:NFLX:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NFLX:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NFLX",
       "horizonSessions": 20,
-      "probability": 0.49983556,
+      "probability": 0.49983555,
       "uncertainty": {
-        "low": 0.00983556,
-        "high": 0.98983556,
+        "low": 0.00983555,
+        "high": 0.98983555,
         "ensembleStd": 0.00026041,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 62.34,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": 2.794e-05,
+      "changeFromPrevious": 2.793e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -4692,7 +4692,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": 9.19e-06,
+          "probabilityContribution": 9.18e-06,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -4718,13 +4718,13 @@
       ]
     },
     {
-      "id": "2026-12-31:NFLX:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NFLX:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NFLX",
       "horizonSessions": 60,
-      "probability": 0.51444146,
+      "probability": 0.51444145,
       "uncertainty": {
-        "low": 0.02444146,
+        "low": 0.02444145,
         "high": 1,
         "ensembleStd": 0.00082811,
         "conformalRadius80": 0.51429318,
@@ -4732,13 +4732,13 @@
       },
       "initialPrice": 62.34,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -5.578e-05,
+      "changeFromPrevious": -5.579e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -4784,7 +4784,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NKE:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NKE:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NKE",
       "horizonSessions": 5,
@@ -4798,11 +4798,11 @@
       },
       "initialPrice": 32.439999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -9.116e-05,
       "decisionThreshold": 0.5,
@@ -4850,7 +4850,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NKE:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NKE:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NKE",
       "horizonSessions": 20,
@@ -4864,18 +4864,18 @@
       },
       "initialPrice": 32.439999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": 4.736e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "drawdown_252",
-          "probabilityContribution": 9.17e-05,
+          "probabilityContribution": 9.169e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -4916,7 +4916,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NKE:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NKE:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NKE",
       "horizonSessions": 60,
@@ -4930,11 +4930,11 @@
       },
       "initialPrice": 32.439999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.084e-05,
       "decisionThreshold": 0.5,
@@ -4982,7 +4982,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NVDA:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NVDA:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NVDA",
       "horizonSessions": 5,
@@ -4996,11 +4996,11 @@
       },
       "initialPrice": 134.850006,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00014268,
       "decisionThreshold": 0.5,
@@ -5048,7 +5048,7 @@
       ]
     },
     {
-      "id": "2026-12-31:NVDA:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NVDA:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NVDA",
       "horizonSessions": 20,
@@ -5062,11 +5062,11 @@
       },
       "initialPrice": 134.850006,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.561e-05,
       "decisionThreshold": 0.5,
@@ -5088,7 +5088,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": -3.696e-05,
+          "probabilityContribution": -3.695e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -5114,13 +5114,13 @@
       ]
     },
     {
-      "id": "2026-12-31:NVDA:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:NVDA:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "NVDA",
       "horizonSessions": 60,
-      "probability": 0.5143041,
+      "probability": 0.51430411,
       "uncertainty": {
-        "low": 0.0243041,
+        "low": 0.02430411,
         "high": 1,
         "ensembleStd": 0.00065842,
         "conformalRadius80": 0.51429318,
@@ -5128,18 +5128,18 @@
       },
       "initialPrice": 134.850006,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.00019314,
+      "changeFromPrevious": -0.00019313,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "drawdown_252",
-          "probabilityContribution": 0.00010474,
+          "probabilityContribution": 0.00010473,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -5180,7 +5180,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ORCL:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ORCL:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ORCL",
       "horizonSessions": 5,
@@ -5194,11 +5194,11 @@
       },
       "initialPrice": 111.040001,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00011449,
       "decisionThreshold": 0.5,
@@ -5246,7 +5246,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ORCL:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ORCL:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ORCL",
       "horizonSessions": 20,
@@ -5260,11 +5260,11 @@
       },
       "initialPrice": 111.040001,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -9.23e-06,
       "decisionThreshold": 0.5,
@@ -5276,7 +5276,7 @@
         },
         {
           "feature": "vol_60",
-          "probabilityContribution": -3.599e-05,
+          "probabilityContribution": -3.598e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -5312,7 +5312,7 @@
       ]
     },
     {
-      "id": "2026-12-31:ORCL:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:ORCL:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "ORCL",
       "horizonSessions": 60,
@@ -5326,11 +5326,11 @@
       },
       "initialPrice": 111.040001,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010348,
       "decisionThreshold": 0.5,
@@ -5357,7 +5357,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": -2.461e-05,
+          "probabilityContribution": -2.46e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -5378,7 +5378,7 @@
       ]
     },
     {
-      "id": "2026-12-31:PFE:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:PFE:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "PFE",
       "horizonSessions": 5,
@@ -5386,17 +5386,17 @@
       "uncertainty": {
         "low": 0.01049711,
         "high": 0.99049711,
-        "ensembleStd": 0.00139686,
+        "ensembleStd": 0.00139687,
         "conformalRadius80": 0.5004702,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 26.41,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012209,
       "decisionThreshold": 0.5,
@@ -5444,7 +5444,7 @@
       ]
     },
     {
-      "id": "2026-12-31:PFE:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:PFE:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "PFE",
       "horizonSessions": 20,
@@ -5458,11 +5458,11 @@
       },
       "initialPrice": 26.41,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -2.489e-05,
       "decisionThreshold": 0.5,
@@ -5510,7 +5510,7 @@
       ]
     },
     {
-      "id": "2026-12-31:PFE:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:PFE:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "PFE",
       "horizonSessions": 60,
@@ -5524,11 +5524,11 @@
       },
       "initialPrice": 26.41,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012985,
       "decisionThreshold": 0.5,
@@ -5576,7 +5576,7 @@
       ]
     },
     {
-      "id": "2026-12-31:TSLA:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:TSLA:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "TSLA",
       "horizonSessions": 5,
@@ -5590,11 +5590,11 @@
       },
       "initialPrice": 389.98999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.0001424,
       "decisionThreshold": 0.5,
@@ -5642,7 +5642,7 @@
       ]
     },
     {
-      "id": "2026-12-31:TSLA:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:TSLA:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "TSLA",
       "horizonSessions": 20,
@@ -5656,11 +5656,11 @@
       },
       "initialPrice": 389.98999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.51e-05,
       "decisionThreshold": 0.5,
@@ -5708,7 +5708,7 @@
       ]
     },
     {
-      "id": "2026-12-31:TSLA:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:TSLA:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "TSLA",
       "horizonSessions": 60,
@@ -5722,11 +5722,11 @@
       },
       "initialPrice": 389.98999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00019275,
       "decisionThreshold": 0.5,
@@ -5774,7 +5774,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UBER:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UBER:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UBER",
       "horizonSessions": 5,
@@ -5788,11 +5788,11 @@
       },
       "initialPrice": 58.369999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00010538,
       "decisionThreshold": 0.5,
@@ -5840,27 +5840,27 @@
       ]
     },
     {
-      "id": "2026-12-31:UBER:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UBER:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UBER",
       "horizonSessions": 20,
-      "probability": 0.49982213,
+      "probability": 0.49982212,
       "uncertainty": {
-        "low": 0.00982213,
-        "high": 0.98982213,
+        "low": 0.00982212,
+        "high": 0.98982212,
         "ensembleStd": 0.00026056,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 58.369999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": 1.451e-05,
+      "changeFromPrevious": 1.45e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -5906,7 +5906,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UBER:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UBER:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UBER",
       "horizonSessions": 60,
@@ -5920,11 +5920,11 @@
       },
       "initialPrice": 58.369999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -7.65e-05,
       "decisionThreshold": 0.5,
@@ -5961,7 +5961,7 @@
         },
         {
           "feature": "beta_60",
-          "probabilityContribution": 1.127e-05,
+          "probabilityContribution": 1.126e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -5972,7 +5972,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UNH:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UNH:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UNH",
       "horizonSessions": 5,
@@ -5986,11 +5986,11 @@
       },
       "initialPrice": 350.100006,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012418,
       "decisionThreshold": 0.5,
@@ -6038,27 +6038,27 @@
       ]
     },
     {
-      "id": "2026-12-31:UNH:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UNH:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UNH",
       "horizonSessions": 20,
-      "probability": 0.4997771,
+      "probability": 0.49977709,
       "uncertainty": {
-        "low": 0.0097771,
-        "high": 0.9897771,
+        "low": 0.00977709,
+        "high": 0.98977709,
         "ensembleStd": 0.00027095,
         "conformalRadius80": 0.500305,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 350.100006,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -3.052e-05,
+      "changeFromPrevious": -3.053e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -6104,7 +6104,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UNH:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UNH:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UNH",
       "horizonSessions": 60,
@@ -6118,11 +6118,11 @@
       },
       "initialPrice": 350.100006,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00013623,
       "decisionThreshold": 0.5,
@@ -6170,27 +6170,27 @@
       ]
     },
     {
-      "id": "2026-12-31:UPS:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UPS:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UPS",
       "horizonSessions": 5,
-      "probability": 0.50049182,
+      "probability": 0.50049181,
       "uncertainty": {
-        "low": 0.01049182,
-        "high": 0.99049182,
+        "low": 0.01049181,
+        "high": 0.99049181,
         "ensembleStd": 0.00140435,
         "conformalRadius80": 0.5004702,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 114.050003,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.00012738,
+      "changeFromPrevious": -0.00012739,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -6236,7 +6236,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UPS:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UPS:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UPS",
       "horizonSessions": 20,
@@ -6250,18 +6250,18 @@
       },
       "initialPrice": 114.050003,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.92e-05,
       "decisionThreshold": 0.5,
       "contributions": [
         {
           "feature": "spy_ret_20",
-          "probabilityContribution": 2.336e-05,
+          "probabilityContribution": 2.335e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -6302,7 +6302,7 @@
       ]
     },
     {
-      "id": "2026-12-31:UPS:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:UPS:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "UPS",
       "horizonSessions": 60,
@@ -6316,11 +6316,11 @@
       },
       "initialPrice": 114.050003,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00014636,
       "decisionThreshold": 0.5,
@@ -6332,7 +6332,7 @@
         },
         {
           "feature": "spy_ret_20",
-          "probabilityContribution": 2.927e-05,
+          "probabilityContribution": 2.926e-05,
           "method": "Probabilidad original menos probabilidad al reemplazar la variable por su media de entrenamiento"
         },
         {
@@ -6368,7 +6368,7 @@
       ]
     },
     {
-      "id": "2026-12-31:WMT:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:WMT:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "WMT",
       "horizonSessions": 5,
@@ -6382,11 +6382,11 @@
       },
       "initialPrice": 123.209999,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012056,
       "decisionThreshold": 0.5,
@@ -6434,7 +6434,7 @@
       ]
     },
     {
-      "id": "2026-12-31:WMT:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:WMT:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "WMT",
       "horizonSessions": 20,
@@ -6448,11 +6448,11 @@
       },
       "initialPrice": 123.209999,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -2.197e-05,
       "decisionThreshold": 0.5,
@@ -6500,7 +6500,7 @@
       ]
     },
     {
-      "id": "2026-12-31:WMT:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:WMT:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "WMT",
       "horizonSessions": 60,
@@ -6514,11 +6514,11 @@
       },
       "initialPrice": 123.209999,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012509,
       "decisionThreshold": 0.5,
@@ -6566,7 +6566,7 @@
       ]
     },
     {
-      "id": "2026-12-31:XOM:5:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:XOM:5:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "XOM",
       "horizonSessions": 5,
@@ -6580,11 +6580,11 @@
       },
       "initialPrice": 163.729996,
       "estimatedMaturityDate": "2027-01-07",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -0.00012451,
       "decisionThreshold": 0.5,
@@ -6632,7 +6632,7 @@
       ]
     },
     {
-      "id": "2026-12-31:XOM:20:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:XOM:20:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "XOM",
       "horizonSessions": 20,
@@ -6646,11 +6646,11 @@
       },
       "initialPrice": 163.729996,
       "estimatedMaturityDate": "2027-01-28",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
       "changeFromPrevious": -3.239e-05,
       "decisionThreshold": 0.5,
@@ -6698,27 +6698,27 @@
       ]
     },
     {
-      "id": "2026-12-31:XOM:60:neural-v8-20261006-regularized-a2f10aa7ee",
+      "id": "2026-12-31:XOM:60:neural-v8-20261006-regularized-7cc26cf63a",
       "predictionDate": "2026-12-31",
       "ticker": "XOM",
       "horizonSessions": 60,
-      "probability": 0.51436047,
+      "probability": 0.51436046,
       "uncertainty": {
-        "low": 0.02436047,
+        "low": 0.02436046,
         "high": 1,
-        "ensembleStd": 0.00072657,
+        "ensembleStd": 0.00072656,
         "conformalRadius80": 0.51429318,
         "method": "Desacuerdo del deep ensemble + residual split-conformal temporal al 80%; no es garantía"
       },
       "initialPrice": 163.729996,
       "estimatedMaturityDate": "2027-03-25",
-      "modelVersion": "neural-v8-20261006-regularized-a2f10aa7ee",
+      "modelVersion": "neural-v8-20261006-regularized-7cc26cf63a",
       "modelFamily": "persistent-neural-research-v8",
       "modelRole": "champion",
-      "modelHash": "sha256:07880fe7c376e002df8640bbca1955d4c82b27b87b744ce65d75ea3a77f48e4f",
-      "dataHash": "sha256:d595b3bd98e2024532c664e6f99db61e8dcb9e2fea2703e3c5bf84636ff5978b",
+      "modelHash": "sha256:ad6d0a60dc807146ed7f0f871b90eff53bed54cfaefba77f21681a57985722e8",
+      "dataHash": "sha256:3f7a00aed5d40d181d0cd0605cfd5c8e9606b10e1e6fdfc37ddbfb242a7487be",
       "status": "pending",
-      "changeFromPrevious": -0.00013677,
+      "changeFromPrevious": -0.00013678,
       "decisionThreshold": 0.5,
       "contributions": [
         {
@@ -6765,7 +6765,7 @@
     }
   ],
   "ledger": {
-    "records": 12864,
+    "records": 12960,
     "evaluated": 8896
   },
   "globalSensitivity": [
